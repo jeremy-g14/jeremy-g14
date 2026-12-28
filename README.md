@@ -2,7 +2,7 @@
 <!-- BANNER -->
 <div align="center">
 
-# 👋 ¡Hola! Soy Jeremy
+# 👋 Jeremy Gonzalez
 
 ### Estudiante de Ingeniería Informática 💻
 
@@ -22,9 +22,9 @@ automatización y nuevas tecnologías.
 
 ---
 
-## 👨‍💻 Sobre mí
+## 👨‍💻 perfil 
 
-Soy estudiante de **Ingeniería Informática en la Universidad de Panamá**, apasionado por la tecnología, la programación y el desarrollo de soluciones que aporten valor.
+Estudiante de **Ingeniería Informática en la Universidad de Panamá**, apasionado por la tecnología, la programación y el desarrollo de soluciones que aporten valor.
 
 Me interesa aprender, experimentar y construir proyectos que me permitan fortalecer mis conocimientos y adquirir experiencia en el desarrollo de software.
 
