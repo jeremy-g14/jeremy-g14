@@ -71,21 +71,7 @@ Mi objetivo es transformar los conocimientos adquiridos en proyectos prácticos 
 
 ## 🚀 Proyectos destacados
 
-Aquí encontrarás proyectos académicos y personales desarrollados
-durante mi formación en Ingeniería Informática.
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| Sistema de emergencias | Sistema de monitoreo y reporte de emergencias comunitarias. | Java, MySQL |
-| Métodos numéricos | Implementación de métodos de Bisección y Secante. | Python, FastAPI |
-| Runge-Kutta RK2 | Aplicación para resolver problemas mediante métodos numéricos. | Python, NiceGUI, Docker |
-| Sistema de inventario | Aplicación de escritorio para gestión de inventario. | Java, Swing |
-| Menú digital | Plataforma de menú interactivo con pedidos por WhatsApp. | HTML, CSS, JavaScript |
-| Algoritmo de Dijkstra | Implementación de un algoritmo de búsqueda de caminos mínimos. | Programación |
-
-> Cada proyecto cuenta con su propio repositorio y documentación.
-
----
 
 ## 🎯 Actualmente aprendiendo
 
@@ -99,17 +85,6 @@ durante mi formación en Ingeniería Informática.
 
 ## 📊 GitHub Statistics
 
-<div align="center">
-
-<img height="165"
-src="https://github-readme-stats.vercel.app/api?username=jeremy-g14&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img height="165"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeremy-g14&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 ## 📫 Contacto
 
